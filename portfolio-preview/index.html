@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Alex Vargas is a software engineer in San Diego. Currently at Amazon, previously a startup co-founder and AR lead. He writes and builds around software, AI agents, and product ideas." />
+  <meta name="description" content="Alex Vargas is a software engineer in San Diego. His path runs from fintech and computer vision to large-scale systems at Amazon, with current experiments in AI agents, developer tools, and robotics." />
   <meta name="robots" content="noindex,nofollow" />
   <meta name="theme-color" content="#f3f0e8" />
   <title>Alex Vargas — Software Engineer</title>
@@ -15,7 +15,8 @@
       <a class="name" href="#top">Alex Vargas</a>
       <nav aria-label="Primary navigation">
         <a href="#work">Work</a>
-        <a href="#side-projects">Side projects</a>
+        <a href="#projects">Projects</a>
+        <a href="#path">Path</a>
         <a href="#notes">Notes</a>
         <a href="../cv.pdf" target="_blank" rel="noreferrer">Résumé ↗</a>
       </nav>
@@ -27,8 +28,8 @@
       <div class="intro-main">
         <p class="kicker">Software engineer · San Diego</p>
         <h1>Hi, I’m Alex.</h1>
-        <p class="lede">I’ve spent the last several years building large-scale systems at Amazon. Before that I co-founded a fintech company, led an augmented-reality product, and wrote a lot of software that had to work outside a demo.</p>
-        <p class="lede">Lately I’ve been thinking a lot about what happens when software engineers stop doing everything themselves and start working with capable agents.</p>
+        <p class="lede">I’ve gone from building an ERP, to co-founding a fintech company, to computer vision, to large-scale systems at Amazon.</p>
+        <p class="lede lede-muted">Now I’m interested in what happens when capable agents become part of the engineering team—not just another tool.</p>
         <div class="inline-links">
           <a href="https://github.com/aialexvargas" target="_blank" rel="noreferrer">GitHub ↗</a>
           <a href="https://www.linkedin.com/in/alexvargasdev/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
@@ -37,71 +38,177 @@
       </div>
 
       <aside class="now-note" aria-label="Current snapshot">
-        <p class="label">Right now</p>
+        <p class="label">Now</p>
         <dl>
-          <div><dt>Work</dt><dd>Amazon</dd></div>
-          <div><dt>Based</dt><dd>San Diego</dd></div>
-          <div><dt>Thinking about</dt><dd>Agents, developer tools, robotics</dd></div>
-          <div><dt>Probably drinking</dt><dd>Espresso, no sugar</dd></div>
+          <div><dt>Day job</dt><dd>Software Engineer at Amazon</dd></div>
+          <div><dt>Building</dt><dd>AI Gym + a finance simulator</dd></div>
+          <div><dt>Exploring</dt><dd>Coding agents, robotics, computer vision</dd></div>
+          <div><dt>Usually</dt><dd>Turning a spreadsheet or idea into software</dd></div>
         </dl>
       </aside>
+    </section>
+
+    <section class="career-arc" aria-label="Career arc">
+      <div class="arc-item"><span>2011</span><strong>ERP</strong><small>software meets operations</small></div>
+      <div class="arc-arrow">→</div>
+      <div class="arc-item"><span>2015</span><strong>Fintech founder</strong><small>product + engineering</small></div>
+      <div class="arc-arrow">→</div>
+      <div class="arc-item"><span>2018</span><strong>AR / vision</strong><small>software sees the world</small></div>
+      <div class="arc-arrow">→</div>
+      <div class="arc-item"><span>2019</span><strong>Amazon</strong><small>systems at scale</small></div>
+      <div class="arc-arrow">→</div>
+      <div class="arc-item"><span>Now</span><strong>Agents</strong><small>software that collaborates</small></div>
     </section>
 
     <section class="section" id="work">
       <div class="section-title">
         <span>01</span>
-        <h2>Selected work</h2>
+        <h2>Work I’m proud of</h2>
       </div>
-      <p class="section-intro">A few things I can talk about publicly. The interesting part is usually less “what technology did you use?” and more “how did you make a messy problem tractable?”</p>
+      <p class="section-intro">The details I can share publicly are intentionally high level. What matters here is the shape of the problem and the part I played in solving it.</p>
 
-      <div class="work-list">
-        <article class="work-item">
-          <div class="work-meta"><span>Amazon</span><span>Returns</span></div>
-          <div class="work-copy">
-            <h3>Getting several systems and teams to behave like one product.</h3>
-            <p>I led technical design work for a cross-team effort around customer returns. The challenge wasn’t one clever service—it was coordinating distributed workflows, ownership boundaries, operational signals, and product behavior across a much larger system. The program delivered significant annual business impact.</p>
+      <div class="case-list">
+        <article class="case-study">
+          <div class="case-head">
+            <div class="work-meta"><span>Amazon</span><span>Returns</span></div>
+            <h3>Making several systems and teams behave like one product.</h3>
+          </div>
+          <div class="case-grid">
+            <div><span class="case-label">The problem</span><p>A customer sees one returns experience. Internally, that experience crosses multiple services, workflows, ownership boundaries, and teams.</p></div>
+            <div><span class="case-label">My part</span><p>I led technical design across the system: how the pieces interacted, where responsibilities lived, how failures surfaced, and how teams could move without breaking the larger experience.</p></div>
+            <div><span class="case-label">Why it mattered</span><p>The program reduced friction in a high-volume customer journey and delivered significant annual business impact.</p></div>
           </div>
         </article>
 
-        <article class="work-item">
-          <div class="work-meta"><span>Amazon</span><span>Grocery</span></div>
-          <div class="work-copy">
-            <h3>Finding bad catalog data before customers have to.</h3>
-            <p>I built serverless pipelines that looked for issues in grocery catalog data—things like product text, images, and pricing—and helped turn detection into a practical path toward correction. Less glamorous than an AI demo, much more useful when it runs every day.</p>
+        <article class="case-study">
+          <div class="case-head">
+            <div class="work-meta"><span>Amazon</span><span>Operations</span></div>
+            <h3>Software where time is literally part of the data model.</h3>
+          </div>
+          <div class="case-grid">
+            <div><span class="case-label">The problem</span><p>Perishable inventory does not wait politely for software. Items lose value with time, and operational decisions have to reflect that reality.</p></div>
+            <div><span class="case-label">My part</span><p>I worked on systems that helped fulfillment-center workers prioritize inventory with limited shelf life and turn system state into a clear next action.</p></div>
+            <div><span class="case-label">Why it mattered</span><p>The output was not another dashboard. It changed what someone physically did next inside an operation.</p></div>
           </div>
         </article>
 
-        <article class="work-item">
-          <div class="work-meta"><span>Amazon</span><span>Operations</span></div>
-          <div class="work-copy">
-            <h3>Software for inventory that has an expiration date.</h3>
-            <p>I worked on systems used in fulfillment operations to prioritize perishable inventory with limited shelf life. It’s a nice example of software where the output is not another screen—it changes what a person physically does next.</p>
+        <article class="case-study">
+          <div class="case-head">
+            <div class="work-meta"><span>Amazon</span><span>Conversational AI</span></div>
+            <h3>Designing the seam between agents and production systems.</h3>
+          </div>
+          <div class="case-grid">
+            <div><span class="case-label">The problem</span><p>An agent becomes useful only when it can safely act on real systems, with the right context, tools, boundaries, and failure behavior.</p></div>
+            <div><span class="case-label">My part</span><p>I designed agent profiles, APIs, and orchestration patterns for conversational experiences, with particular attention to how agents integrate with existing services.</p></div>
+            <div><span class="case-label">Why it mattered</span><p>It moved the conversation from “what can the model say?” toward “what can the system reliably do?”—the part of agentic software I find most interesting.</p></div>
+          </div>
+        </article>
+      </div>
+
+      <p class="work-footnote">Also: serverless pipelines for grocery catalog quality, operational tooling, observability, and a lot of Java/AWS work that is more useful than it is photogenic.</p>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-title">
+        <span>02</span>
+        <h2>Things I’m building</h2>
+      </div>
+      <p class="section-intro">Most of my side projects start as a problem I keep having. These visuals are working concept sketches, not polished product screenshots.</p>
+
+      <div class="featured-projects">
+        <article class="featured-project">
+          <div class="project-visual gym-visual" aria-label="AI Gym concept sketch">
+            <div class="visual-caption">concept sketch · AI Gym</div>
+            <div class="phone-frame">
+              <div class="phone-top"><span>Today</span><span>•••</span></div>
+              <div class="workout-title"><small>Upper body</small><strong>Chest + triceps</strong><p>Built from your last sessions, recovery, and available equipment.</p></div>
+              <div class="metric-row"><div><span>Recovery</span><strong>Good</strong></div><div><span>Est.</span><strong>58 min</strong></div><div><span>Focus</span><strong>Chest</strong></div></div>
+              <div class="exercise-line"><span>01</span><div><strong>Incline press</strong><small>4 × 8–10</small></div></div>
+              <div class="exercise-line"><span>02</span><div><strong>Chest press</strong><small>3 × 10–12</small></div></div>
+              <div class="exercise-line"><span>03</span><div><strong>Cable fly</strong><small>3 × 12–15</small></div></div>
+            </div>
+          </div>
+          <div class="project-copy">
+            <div class="project-heading"><h3>AI Gym</h3><span>Building</span></div>
+            <p>I don’t want another workout generator. I want a coach that remembers what I trained, what equipment I have, what I skipped, how I’m recovering, and what I’m optimizing for.</p>
+            <p class="project-question">The question: <em>what changes when a fitness app has memory?</em></p>
           </div>
         </article>
 
-        <article class="work-item">
-          <div class="work-meta"><span>Amazon</span><span>Conversational AI</span></div>
-          <div class="work-copy">
-            <h3>Designing the seams between agents and real systems.</h3>
-            <p>I’ve worked on architecture for agent-based customer experiences, including how agents are defined, what tools and APIs they can use, and how they fit into existing services. I’m especially interested in the boring-but-important parts: boundaries, context, failure modes, and evaluation.</p>
+        <article class="featured-project reverse">
+          <div class="project-visual finance-visual" aria-label="Personal finance simulator concept sketch">
+            <div class="visual-caption">concept sketch · finance simulator</div>
+            <div class="finance-window">
+              <div class="window-top"><strong>Scenario lab</strong><span>Personal</span></div>
+              <div class="scenario-tabs"><span class="active">Baseline</span><span>Pay debt faster</span><span>Invest more</span></div>
+              <div class="mini-chart" aria-hidden="true"><i style="height:34%"></i><i style="height:45%"></i><i style="height:42%"></i><i style="height:58%"></i><i style="height:66%"></i><i style="height:78%"></i><i style="height:91%"></i></div>
+              <div class="finance-row"><span>Monthly cash flow</span><strong>positive</strong></div>
+              <div class="finance-row"><span>Debt-free date</span><strong>changes with scenario</strong></div>
+              <div class="finance-row"><span>Next RSU event</span><strong>modeled</strong></div>
+              <div class="what-if"><span>What if…</span><p>I redirect extra cash toward the highest-interest balance?</p></div>
+            </div>
+          </div>
+          <div class="project-copy">
+            <div class="project-heading"><h3>Personal finance simulator</h3><span>Prototype</span></div>
+            <p>I tend to build things twice: first in a spreadsheet, then as an app when the spreadsheet gets annoying. This one combines cash flow, RSUs, debt, investments, and scenario planning.</p>
+            <p class="project-question">The question: <em>can “what if?” become the primary interface for personal finance?</em></p>
+          </div>
+        </article>
+
+        <article class="featured-project">
+          <div class="project-visual agent-visual" aria-label="Agent workflow concept sketch">
+            <div class="visual-caption">working model · agent experiments</div>
+            <div class="agent-board">
+              <div class="agent-node human"><span>you</span><strong>intent + judgment</strong></div>
+              <div class="connector-line"></div>
+              <div class="agent-row"><div class="agent-node"><span>explorer</span><strong>map context</strong></div><div class="agent-node"><span>builder</span><strong>implement</strong></div><div class="agent-node"><span>reviewer</span><strong>challenge</strong></div></div>
+              <div class="review-loop">review → evidence → revise</div>
+            </div>
+          </div>
+          <div class="project-copy">
+            <div class="project-heading"><h3>Agent experiments</h3><span>Ongoing</span></div>
+            <p>I use coding agents every day and keep testing where delegation actually helps: codebase exploration, implementation, testing, review, and multi-agent workflows.</p>
+            <p class="project-question">The question: <em>what should the human stop doing—and what should never be delegated?</em></p>
+          </div>
+        </article>
+
+        <article class="featured-project reverse">
+          <div class="project-visual robot-visual" aria-label="Robotics concept sketch">
+            <div class="visual-caption">rabbit hole · robotics</div>
+            <div class="robot-sketch">
+              <div class="camera-eye"></div>
+              <div class="robot-head">VISION</div>
+              <div class="robot-body"><span>Jetson / Pi</span><strong>perception → decision → motion</strong></div>
+              <div class="robot-wheel left"></div><div class="robot-wheel right"></div>
+              <div class="sketch-note one">camera</div><div class="sketch-note two">compute</div><div class="sketch-note three">motors</div>
+            </div>
+          </div>
+          <div class="project-copy">
+            <div class="project-heading"><h3>Robotics</h3><span>Rabbit hole</span></div>
+            <p>Currently finding increasingly expensive ways to make computers move: Raspberry Pi, Jetson, computer vision, simulation, sensors, and small robots.</p>
+            <p class="project-question">The question: <em>how much more interesting does software get when it can affect the physical world?</em></p>
           </div>
         </article>
       </div>
     </section>
 
-    <section class="section history" id="history">
+    <section class="section history" id="path">
       <div class="section-title">
-        <span>02</span>
-        <h2>Before the current chapter</h2>
+        <span>03</span>
+        <h2>The path here</h2>
       </div>
       <div class="timeline">
+        <div class="timeline-row current">
+          <time>2019–now</time>
+          <div><strong>Amazon · Software Engineer</strong><p>Distributed systems, AWS, operational products, customer experiences, and increasingly AI/agentic systems.</p></div>
+        </div>
         <div class="timeline-row">
           <time>2018–2019</time>
           <div><strong>Corvus · Lead Developer</strong><p>Built an augmented-reality try-on experience for eyewear and worked on the computer-vision architecture behind it.</p></div>
         </div>
         <div class="timeline-row">
           <time>2015–2017</time>
-          <div><strong>SimplePay · Co-founder / Technical Lead</strong><p>Co-founded a fintech startup in Mexico that let people pay household bills. I designed the architecture and led the engineering side of the product.</p></div>
+          <div><strong>SimplePay · Co-founder / Technical Lead</strong><p>Co-founded a fintech startup in Mexico, designed the architecture, and led the engineering side of the product.</p></div>
         </div>
         <div class="timeline-row">
           <time>2013–2015</time>
@@ -109,35 +216,8 @@
         </div>
         <div class="timeline-row">
           <time>2011–2013</time>
-          <div><strong>Rancho Cardenas · Software Engineer</strong><p>Built an ERP to replace manual business workflows. It was one of the first times I got to see software materially change how a company operated.</p></div>
+          <div><strong>Rancho Cardenas · Software Engineer</strong><p>Built an ERP to replace manual workflows—the first time I saw software materially change how a company operated.</p></div>
         </div>
-      </div>
-    </section>
-
-    <section class="section" id="side-projects">
-      <div class="section-title">
-        <span>03</span>
-        <h2>Side projects & rabbit holes</h2>
-      </div>
-      <p class="section-intro">I build a lot of things that may or may not become companies. That’s usually the point.</p>
-
-      <div class="project-list">
-        <article>
-          <div class="project-heading"><h3>AI Gym</h3><span>Building</span></div>
-          <p>An experiment in what a workout app looks like when the coach actually remembers you—what you trained, what equipment you have, how you’re recovering, and what you’re trying to look like before the next vacation.</p>
-        </article>
-        <article>
-          <div class="project-heading"><h3>Personal finance simulator</h3><span>Prototype</span></div>
-          <p>I tend to build things twice: first in a spreadsheet, then as an app when the spreadsheet gets annoying. This one models income, RSUs, debt payoff, investments, and all the “what if I…” questions that come with them.</p>
-        </article>
-        <article>
-          <div class="project-heading"><h3>Agent experiments</h3><span>Ongoing</span></div>
-          <p>I use coding agents every day and keep experimenting with delegation, context, review loops, multi-agent setups, and where the human should stay firmly in the loop.</p>
-        </article>
-        <article>
-          <div class="project-heading"><h3>Robotics</h3><span>Rabbit hole</span></div>
-          <p>Currently finding increasingly expensive ways to make computers move. Raspberry Pi, Jetson, computer vision, small robots, and an unreasonable number of tabs open for parts I probably don’t need.</p>
-        </article>
       </div>
     </section>
 
@@ -165,6 +245,11 @@
         <div><span>Draft</span><p>Building a workout app because I got tired of deciding what to train.</p></div>
         <div><span>Draft</span><p>Why every personal finance project eventually becomes a scenario simulator.</p></div>
       </div>
+    </section>
+
+    <section class="working-set" aria-label="Technology working set">
+      <span>Working set</span>
+      <p>Mostly Java, TypeScript, AWS, React, Swift, and Python. Increasingly: agents.</p>
     </section>
 
     <section class="closing">
