@@ -6,8 +6,8 @@ Personal website of Alex Vargas, a software engineer in New York working on gene
 
 ## What's here
 
-- `index.html`: homepage with a short bio and work history
-- `style.css` and `script.js`: styling, dark mode and expandable job details
+- `index.html`: the whole homepage, in English and Spanish, with its styles and scripts
+- `bricolage-grotesque.woff2`: the typeface, [Bricolage Grotesque](https://github.com/ateliertriay/bricolage) (SIL Open Font License)
 - `cv.pdf`: current resume
 
 ## How it's built

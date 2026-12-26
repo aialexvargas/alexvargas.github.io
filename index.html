@@ -1,154 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Alex Vargas</title>
-
-  <!-- Google Font: Nunito Sans -->
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet" />
-
-  <!-- Font Awesome for icons -->
-  <script src="https://kit.fontawesome.com/833d5f91d4.js" crossorigin="anonymous"></script>
-
-  <link rel="stylesheet" href="style.css">
-
-  <link rel="icon" type="image/png" href="favicon.ico" />
-
-
-  <script>
-    /* 
-      Immediately set the correct theme class (dark or not) 
-      before the body is rendered to avoid flicker.
-    */
-    (function() {
-      const savedTheme = localStorage.getItem('theme');
-      if (savedTheme === 'dark') {
-        document.documentElement.classList.add('dark');
-      }
-    })();
-  </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alex Vargas</title>
+<meta name="description" content="Alex Vargas is a software engineer at Amazon in New York, working on generative AI at Prime Video AI Studios.">
+<link rel="icon" href="favicon.ico">
+<link rel="preload" href="bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+(function(){var d=document.documentElement,t,l;try{t=localStorage.getItem('theme');l=localStorage.getItem('lang')}catch(e){}
+if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+if(l!=='en'&&l!=='es')l=/^es/i.test(navigator.language||'')?'es':'en';
+d.dataset.theme=t;d.lang=l})();
+</script>
+<style>
+@font-face{font-family:Bricolage;src:url(bricolage-grotesque.woff2) format('woff2');font-weight:200 800;font-display:swap}
+:root{--bg:#eef2ee;--ink:#10231c;--soft:#54675e;--accent:#08754a;--line:#c9d4cc;color-scheme:light}
+[data-theme=dark]{--bg:#0c1813;--ink:#e4eee7;--soft:#93a79c;--accent:#74dda4;--line:#24382e;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font-family:Bricolage,system-ui,sans-serif;font-size:17px;line-height:1.5;padding-inline:clamp(20px,5vw,72px);transition:background-color .3s,color .3s}
+html[lang=en] [data-l=es],html[lang=es] [data-l=en]{display:none}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:22px}
+header strong{font-weight:600}
+.tools{display:flex;gap:6px;margin-right:-10px}
+.tools button{font:inherit;color:var(--soft);background:none;border:0;border-radius:8px;min-height:44px;padding:0 10px;cursor:pointer}
+.tools button:hover{color:var(--ink)}
+main{flex:1;padding-block:clamp(36px,9vh,110px) 56px}
+.story{margin:0;max-width:23em;font-size:clamp(28px,4.3vw,58px);line-height:1.24;font-weight:480;letter-spacing:-.018em;text-wrap:pretty}
+.k{cursor:pointer;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:.07em;text-underline-offset:.14em;transition:color .2s;-webkit-tap-highlight-color:transparent}
+.k:hover,.k[aria-expanded=true]{color:var(--accent)}
+.k[aria-expanded=true]{text-decoration-color:transparent}
+.x{color:var(--accent)}
+.x[hidden]{display:none}
+.x i{font-style:normal;animation:in .4s both;animation-delay:calc(var(--n)*22ms)}
+@keyframes in{from{opacity:0}}
+.hint{margin:26px 0 0;color:var(--soft)}
+.jobs{list-style:none;margin:clamp(56px,11vh,120px) 0 0;padding:0;max-width:760px}
+.jobs li{display:grid;grid-template-columns:8.2em 9em 1fr;gap:4px 20px;padding:11px 0;border-top:1px solid var(--line)}
+.jobs li>span:first-child{color:var(--soft);font-variant-numeric:tabular-nums}
+.jobs b{font-weight:600}
+footer{display:flex;flex-wrap:wrap;gap:4px 26px;padding-block:20px 30px}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:.25em;padding-block:9px}
+a:hover{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:3px}
+@media(max-width:560px){.jobs li{grid-template-columns:1fr auto}.jobs b{grid-row:1;grid-column:1}.jobs li>span:first-child{grid-row:1;grid-column:2}.jobs li>span:last-child{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
-  <!-- Dark/Light Toggle (fixed at top-right) -->
-  <button class="theme-toggle" id="themeToggle" aria-label="Switch theme">
-    <!-- Default to moon; switched to sun if user has dark saved -->
-    <i class="fa-solid fa-moon"></i>
-  </button>
-
-  <!-- INTRO SECTION -->
-  <section class="section spacer-top spacer-bottom">
-    <h1>Hi, I'm Alex</h1>
-    <p>
-      I'm a software engineer at <b>Amazon</b> in New York, working in AI Studios in Prime Video on bringing generative AI into real products. Before Amazon, I co-founded SimplePay, a fintech startup for paying bills in Mexico.
-    </p>
-    <p>
-      I love tackling technical challenges, leading cross-functional collaborations, and driving innovative ideas forward. 
-      With experience in both startups and global tech organizations, I’ve developed a strong ability to adapt to diverse environments and deliver results that align with both immediate needs and long-term goals.
-    </p>
-  </section>
-
-  <!-- EMPLOYMENT SECTION -->
-  <section class="section spacer-bottom employment-history">
-    <h2>Employment</h2>
-    <ul class="jobs-list">
-      <li class="job-item">
-        <div class="job-row">
-          <div class="company">Amazon</div>
-          <div class="position">
-            <span class="role">Software Engineer, AI Studios (Prime Video)</span>
-            <span class="years">2026–Present</span>
-          </div>
-        </div>
-        <div class="job-description">
-          <p>Bringing generative AI into real products for Prime Video.</p>
-        </div>
-      </li>
-      <li class="job-item">
-        <div class="job-row">
-          <div class="company">Amazon</div>
-          <div class="position">
-            <span class="role">Software Engineer</span>
-            <span class="years">2019–2026</span>
-          </div>
-        </div>
-        <div class="job-description">
-          <p>Led impactful projects, including a cost-saving initiative that resulted in millions in annual savings, by designing scalable, high-availability systems and optimizing distributed services.
-          </p>
-        </div>
-      </li>
-      <li class="job-item">
-        <div class="job-row">
-          <div class="company">Corvus</div>
-          <div class="position">
-            <span class="role">Lead Developer</span>
-            <span class="years">2018–2019</span>
-          </div>
-        </div>
-        <div class="job-description">
-          <p>Developed an augmented reality try-on app for eyewear and implemented the architecture for Corvus Lens AR with computer vision.</p>
-        </div>
-      </li>
-      <li class="job-item">
-        <div class="job-row">
-          <div class="company">SimplePay</div>
-          <div class="position">
-            <span class="role">Co-founder / Technical Lead</span>
-            <span class="years">2015–2017</span>
-          </div>
-        </div>
-        <div class="job-description">
-          <p>Co-founded this fintech startup and served as the technical lead, designing the system and architecture for an application that enabled customers in Mexico to pay their bills seamlessly. 
-            Led the engineering team responsible for developing and delivering the platform.</p>
-        </div>
-      </li>
-      <li class="job-item">
-        <div class="job-row">
-          <div class="company">Softtek</div>
-          <div class="position">
-            <span class="role">Software Engineer</span>
-            <span class="years">2013–2015</span>
-          </div>
-        </div>
-        <div class="job-description">
-          <p>Developed modular web applications for GE Healthcare and collaborated closely with clients to deliver tailored solutions.
-          </p>
-        </div>
-      </li>
-      <li class="job-item">
-        <div class="job-row">
-          <div class="company">Rancho Cardenas</div>
-          <div class="position">
-            <span class="role">Software Engineer</span>
-            <span class="years">2011–2013</span>
-          </div>
-        </div>
-        <div class="job-description">
-          <p>Designed and implemented an ERP system to automate critical business operations. Delivered rapid web-based solutions to streamline workflows.
-          </p>
-        </div>
-      </li>
-    </ul>
-    <div class="resume-link">
-      <strong>Resume:</strong> 
-      <a href="cv.pdf" target="_blank">View/Download PDF</a>
-    </div>
-  </section>
-
-  <!-- SOCIAL LINKS -->
-  <section class="section spacer-bottom social-footer">
-    <a href="https://instagram.com/alexvargascl/" target="_blank" aria-label="Instagram">
-      <i class="fab fa-instagram"></i>
-    </a>
-    <a href="https://www.linkedin.com/in/alexvargasdev/" target="_blank" aria-label="LinkedIn">
-      <i class="fab fa-linkedin-in"></i>
-    </a>
-    <a href="https://x.com/elalexvargas" target="_blank" aria-label="Twitter">
-      <i class="fab fa-twitter"></i>
-    </a>
-  </section>
-
-   <script src="script.js"></script>
-</body>
-</html>
+<header><strong>Alex Vargas</strong>
+<div class="tools">
+<button id="lang"><span data-l="en" lang="es">Español</span><span data-l="es" lang="en">English</span></button>
+<button id="theme"><span data-l="en">Light/dark</span><span data-l="es">Claro/oscuro</span></button>
+</div></header>
+<main>
+<h1 class="story" data-l="en">Hi, I’m Alex. I’m a software engineer at Amazon in New York, working on generative AI at <span class="k" role="button" tabindex="0" aria-expanded="false" aria-controls="x1">Prime Video AI Studios</span><span class="x" id="x1" hidden>, where I build the tools creative teams use to work with AI</span>. Before that I worked on <span class="k" role="button" tabindex="0" aria-expanded="false" aria-controls="x2">returns and groceries</span><span class="x" id="x2" hidden>, leading a cross-team project that cut product returns and building services that keep the grocery catalog accurate</span>. I also co-founded <span class="k" role="button" tabindex="0" aria-expanded="false" aria-controls="x3">a fintech startup</span><span class="x" id="x3" hidden>&nbsp;called SimplePay, which made it easier to pay bills in Mexico and grew from an MVP to thousands of monthly users</span>, built <span class="k" role="button" tabindex="0" aria-expanded="false" aria-controls="x4">an app for trying on glasses</span><span class="x" id="x4" hidden>&nbsp;in augmented reality, with computer vision doing the hard part</span>, made <span class="k" role="button" tabindex="0" aria-expanded="false" aria-controls="x5">healthcare software</span><span class="x" id="x5" hidden>&nbsp;for General Electric while I was at Softtek</span>, and started out with <span class="k" role="button" tabindex="0" aria-expanded="false" aria-controls="x6">an ERP</span><span class="x" id="x6" hidden>&nbsp;for Rancho Cardenas, back in 2011, that automated its back office</span>.</h1>
+<h1 class="story" data-l="es">Hola, soy Alex. Soy ingeniero de software en Amazon, en Nueva York, y trabajo con IA generativa en <span class="k" role="button" tabindex="0" aria-expanded="false" aria-controls="x7">Prime Video AI Studios</span><span class="x" id="x7" hidden>, donde construyo las herramientas que usan los equipos creativos para trabajar con IA</span>. Antes trabajé en <span class="k" role="button" tabindex="0" aria-expanded="false" aria-controls="x8">devoluciones y supermercado</span><span class="x" id="x8" hidden>, donde lideré un proyecto entre varios equipos que redujo las devoluciones y construí servicios que mantienen al día el catálogo de alimentos</span>. También cofundé <span class="k" role="button" tabindex="0" aria-expanded="false" aria-controls="x9">una startup fintech</span><span class="x" id="x9" hidden>&nbsp;llamada SimplePay, que facilitaba el pago de recibos en México y pasó de un MVP a miles de usuarios al mes</span>, hice <span class="k" role="button" tabindex="0" aria-expanded="false" aria-controls="x10">una app para probarse lentes</span><span class="x" id="x10" hidden>&nbsp;en realidad aumentada, donde la visión por computadora hacía lo difícil</span>, desarrollé <span class="k" role="button" tabindex="0" aria-expanded="false" aria-controls="x11">software para el sector salud</span><span class="x" id="x11" hidden>&nbsp;para General Electric cuando estaba en Softtek</span> y empecé con <span class="k" role="button" tabindex="0" aria-expanded="false" aria-controls="x12">un ERP</span><span class="x" id="x12" hidden>&nbsp;para Rancho Cardenas, allá por 2011, que automatizó su administración</span>.</h1>
+<p class="hint"><span data-l="en">The underlined parts have more to say.</span><span data-l="es">Lo subrayado tiene más que contar.</span></p>
+<ul class="jobs">
+<li><span>2026–<span data-l="en">now</span><span data-l="es">hoy</span></span><b>Amazon</b><span>Prime Video AI Studios</span></li>
+<li><span>2019–2026</span><b>Amazon</b><span><span data-l="en">Software Engineer</span><span data-l="es">Ingeniero de software</span></span></li>
+<li><span>2018–2019</span><b>Corvus</b><span><span data-l="en">Lead Developer</span><span data-l="es">Desarrollador principal</span></span></li>
+<li><span>2015–2017</span><b>SimplePay</b><span><span data-l="en">Co-founder, Technical Lead</span><span data-l="es">Cofundador y líder técnico</span></span></li>
+<li><span>2013–2015</span><b>Softtek</b><span><span data-l="en">Software Engineer</span><span data-l="es">Ingeniero de software</span></span></li>
+<li><span>2011–2013</span><b>Rancho Cardenas</b><span><span data-l="en">Software Engineer</span><span data-l="es">Ingeniero de software</span></span></li>
+</ul>
+</main>
+<footer>
+<a href="cv.pdf" target="_blank" rel="noopener"><span data-l="en">Resume</span><span data-l="es">Currículum</span></a>
+<a href="https://www.linkedin.com/in/alexvargasdev/" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://x.com/elalexvargas" target="_blank" rel="noopener">X</a>
+</footer>
+<script>
+const root=document.documentElement,save=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+document.getElementById('theme').onclick=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';save('theme',root.dataset.theme)};
+document.getElementById('lang').onclick=()=>{root.lang=root.lang==='es'?'en':'es';save('lang',root.lang)};
+document.querySelectorAll('.k').forEach(k=>{
+  const x=document.getElementById(k.getAttribute('aria-controls'));
+  x.innerHTML=x.textContent.split(/( )/).map((w,n)=>w===' '?' ':`<i style="--n:${n/2|0}">${w}</i>`).join('');
+  const go=()=>{x.hidden=!x.hidden;k.setAttribute('aria-expanded',String(!x.hidden))};
+  k.onclick=go;k.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}};
+});
+</script>
+</body></html>
